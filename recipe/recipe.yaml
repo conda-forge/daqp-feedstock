@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.11.2"
+  version: "0.12.0"
 
 package:
   name: daqp
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/daqp/daqp-${{ version }}.tar.gz
-  sha256: 38758ebcaca9a230f87377b371c4f7df82af883f96f28a0bac3689c1eb33fef5
+  sha256: 96a1e45a42d04c0984c891761f4fae2c5c6e606469379a42066c6f77f79d488f
 
 build:
-  number: 1
+  number: 0
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
 requirements:
